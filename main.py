@@ -1,4 +1,4 @@
-"""CAPTCHA voice: select every image containing regret."""
+"""CAPTCHA voice entry: select every image containing regret."""
 
 import os
 from pathlib import Path
